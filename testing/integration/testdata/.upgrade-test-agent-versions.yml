@@ -5,10 +5,10 @@
 # upgrade integration tests.
 
 testVersions:
-  - 9.5.4
-  - 9.5.4-SNAPSHOT
-  - 9.4.7
-  - 9.4.7-SNAPSHOT
-  - 8.19.22-SNAPSHOT
-  - 8.19.21
+  - 9.5.8-SNAPSHOT
+  - 9.5.7+build202611302114
+  - 9.4.10
+  - 9.4.10-SNAPSHOT
+  - 8.19.27-SNAPSHOT
+  - 8.19.26
   - 7.17.29
